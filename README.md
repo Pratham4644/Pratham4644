@@ -28,7 +28,7 @@ Currently obsessed with multimodal RAG for agricultural applications and the que
 ```yaml
 long_term_direction: "multimodal AI for agriculture"
 philosophy: "understand every layer before abstracting it away"
-location: "Shahuwadi, Maharashtra, India · ADCET (2023-2027)"
+location: "Sangli, Maharashtra, India · ADCET (2023-2027)"
 currently_learning: "Japanese 🇯🇵 — grinding toward JLPT N5"
 ```
 
